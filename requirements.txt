@@ -1,0 +1,4 @@
+pyspark>=3.5
+# delta-spark is only needed for local Delta runs; in Databricks it is built in
+# delta-spark>=3.0
+numpy>=1.24
